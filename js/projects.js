@@ -1,26 +1,66 @@
-// ---------------- LIVE PROJECTS ----------------
-// Cards are intentionally limited to unique HTTPS URLs with verified READY Vercel deployments.
+// ---------------- MY PROJECTS: শুধু এই তালিকায় নতুন project যোগ করুন ----------------
+// নতুন project যোগ করতে: নিচের যেকোনো object কপি করে array-এর শেষে বসাও।
+// শুধু name, description, url, icon, color1, color2 বদলালেই হবে।
+// image:"https://..." দিলে thumbnail-এ ছবি দেখাবে; image না দিলে icon-টাই থাকবে।
+// আগের শেষ object-এর পরে comma দেবে; একদম শেষ object-এর পরে comma লাগবে না।
 let PROJECTS = [
   {
-    name: "Shakil APK Store",
-    description: "Discover Android APK apps, releases and source-code projects in one place.",
-    url: "https://shakil-apk-store.vercel.app/",
-    badge: "LIVE",
-    icon: "APK",
-    image: "https://files.catbox.moe/fm82hc.png",
-    color1: "#22C55E",
-    color2: "#065F46"
+    name: "CodeVault",
+    description: "Edit HTML or ZIP files with a live preview.",
+    url: "https://html-code-edits.netlify.app",
+    badge: "HOT",
+    icon: "</>",
+    image: "https://files.catbox.moe/8bsw70.png",
+    color1: "#4D6BFE",
+    color2: "#1E3A8A"
   },
   {
-    name: "Shakil AI Assistant Pro",
-    description: "বাংলা AI assistant for chat, coding, study help and everyday questions.",
-    url: "https://shakil-ai-assistant-pro.vercel.app/",
-    badge: "LIVE",
-    icon: "AI",
-    image: "https://www.google.com/s2/favicons?domain=shakil-ai-assistant-pro.vercel.app&sz=128",
+    name: "TampMail",
+    description: "Create a temporary inbox for verification emails.",
+    url: "https://shakil-tampmail.netlify.app",
+    badge: "HOT",
+    icon: "TM",
+    color1: "#06B6D4",
+    color2: "#075985"
+  },
+  {
+    name: "QR Code Generator",
+    description: "Make custom QR codes for links, Wi-Fi, contacts and more.",
+    url: "https://shakil-api-server.vercel.app",
+    badge: "HOT",
+    icon: "QR",
+    color1: "#10A37F",
+    color2: "#0B6E58"
+  },
+  {
+    name: "Password Generator",
+    description: "Generate strong passwords quickly and easily.",
+    url: "https://randomcountrys-name-generator.netlify.app",
+    badge: "HOT",
+    icon: "PG",
     color1: "#8B5CF6",
-    color2: "#3730A3"
-  }
+    color2: "#5B21B6"
+  },
+  {
+    name: "Shakil APK Store",
+    description: "Publish and browse Android APKs and source files.",
+    url: "https://shakil-apk-store.vercel.app/",
+    badge: "NEW",
+    icon: "APK",
+    image: "https://files.catbox.moe/fm82hc.png",
+    color1: "#F97316",
+    color2: "#9A3412"
+  },
+    {
+    name: "Hosting",
+    description: "coming soon / Host & Deploy Your Messenger Bots — All in One Place!.",
+    url: "",
+    badge: "SOON",
+    icon: "HOST",
+    image: "https://files.catbox.moe/ipmf3l.png",
+    color1: "#F97316",
+    color2: "#9A3412"
+    }
 ];
 
 function renderProjects() {
@@ -28,20 +68,7 @@ function renderProjects() {
   if (!grid) return;
   grid.replaceChildren();
 
-  // Reject missing/non-HTTPS URLs and suppress duplicate destinations.
-  const seenUrls = new Set();
-  const visibleProjects = (Array.isArray(PROJECTS) ? PROJECTS : []).filter(project => {
-    if (!project || typeof project.url !== 'string') return false;
-    let parsed;
-    try { parsed = new URL(project.url.trim()); } catch { return false; }
-    if (parsed.protocol !== 'https:' || !parsed.hostname) return false;
-    const key = parsed.href.replace(/\\/$/, '').toLowerCase();
-    if (seenUrls.has(key)) return false;
-    seenUrls.add(key);
-    return true;
-  });
-
-  if (!visibleProjects.length) {
+  if (!PROJECTS.length) {
     const empty = document.createElement('p');
     empty.className = 'project-empty';
     empty.textContent = 'প্রজেক্ট যোগ করলে এখানে দেখা যাবে';
@@ -49,17 +76,17 @@ function renderProjects() {
     return;
   }
 
-  visibleProjects.forEach(project => {
+  PROJECTS.forEach(project => {
     const card = document.createElement('a');
     card.className = 'project-card';
-    card.href = project.url.trim();
+    card.href = project.url;
     card.target = '_blank';
     card.rel = 'noopener noreferrer';
     card.setAttribute('aria-label', `${project.name}: ${project.description}`);
 
     const badge = document.createElement('span');
     badge.className = 'project-badge';
-    badge.textContent = project.badge || 'LIVE';
+    badge.textContent = project.badge || 'HOT';
 
     const thumb = document.createElement('div');
     thumb.className = 'project-thumb';
@@ -74,14 +101,21 @@ function renderProjects() {
     if ((project.icon || '').length > 2) thumbLabel.style.fontSize = '13px';
     thumb.appendChild(thumbLabel);
 
-    // Project logo images are PNGs; keep a text fallback if an image cannot load.
-    if (typeof project.image === 'string' && project.image.trim()) {
+    // Optional image URL: show it as the project icon; otherwise keep the normal text icon.
+    if (project.image && project.image.trim()) {
       const image = document.createElement('img');
       image.className = 'project-thumb-image';
       image.src = project.image.trim();
-      image.alt = `${project.name || 'Project'} PNG logo`;
+      image.alt = project.name ? `${project.name} icon` : 'Project icon';
       image.loading = 'lazy';
-      image.onerror = () => image.remove();
+      // Keep the normal icon underneath the image as a reliable fallback.
+      thumbLabel.textContent = project.fallbackIcon || project.icon || 'WEB';
+      thumbLabel.style.display = 'flex';
+      image.onerror = () => {
+        image.remove();
+        thumbLabel.textContent = project.fallbackIcon || project.icon || 'WEB';
+        thumbLabel.style.display = 'flex';
+      };
       thumb.appendChild(image);
     }
 
