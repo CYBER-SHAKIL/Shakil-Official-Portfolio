@@ -1,196 +1,137 @@
 <div align="center">
 
-<img src="assets/shakil-store-logo.png" alt="Shakil Dev portfolio logo" width="150">
+# ✦ SHAKIL ✦
 
-# ✨ SHAKIL OFFICIAL PORTFOLIO
+<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=48&duration=2200&pause=500&color=00D9FF&center=true&vCenter=true&width=720&height=90&lines=SHAKIL;OFFICIAL+PORTFOLIO;CREATIVE+PROJECTS" alt="SHAKIL animated title">
 
-### Personal Portfolio · Projects · AI Assistant · Digital Experiences
+### OFFICIAL PORTFOLIO & DIGITAL PROJECTS
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=22&duration=3000&pause=700&color=00D9FF&center=true&vCenter=true&width=700&lines=Welcome+to+Shakil+Dev;Explore+Projects+%26+Creative+Work;Built+with+HTML%2C+CSS+%26+JavaScript" alt="Typing SVG">
+<p>
+  <a href="https://shakil-dev-pro.vercel.app/"><img src="https://img.shields.io/badge/🌐_LIVE_WEBSITE-Visit_Now-00C7E8?style=for-the-badge" alt="Live Website"></a>
+  <a href="https://github.com/CYBER-SHAKIL/Shakil-Official-Portfolio"><img src="https://img.shields.io/badge/GITHUB-Repository-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
+</p>
 
-<br>
+<img src="https://img.shields.io/badge/STATUS-Active-22C55E?style=flat-square">
+<img src="https://img.shields.io/badge/DEPLOYMENT-Vercel-000000?style=flat-square&logo=vercel">
+<img src="https://img.shields.io/badge/MADE_IN-Bangladesh-006A4E?style=flat-square">
 
-[![Live Website](https://img.shields.io/badge/LIVE_WEBSITE-Visit_Portfolio-00C7E8?style=for-the-badge&logo=vercel&logoColor=white)](https://shakil-dev-pro.vercel.app/)
-[![Repository](https://img.shields.io/badge/GITHUB-Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/CYBER-SHAKIL/Shakil-Official-Portfolio)
-[![Deploy](https://img.shields.io/badge/DEPLOYED_ON-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/)
-
-<br>
-
-[![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
-[![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
-[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
-[![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel)](https://vercel.com/)
-[![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=111)](https://firebase.google.com/)
-
-<br>
-
-**Designed & maintained by MD SHAKIL HOSSEN · Bangladesh 🇧🇩**
+**A personal space for projects, experiments and creative work.**
 
 </div>
 
 ---
 
-## 📌 About the Project
+## 👋 Welcome
 
-**Shakil Official Portfolio** is a responsive personal portfolio website that brings together project showcases, social links, video content, an AI-powered chat experience, and a Firebase-backed admin workflow.
+Welcome to **Shakil Official Portfolio** — the home of my digital projects and online creations. This website presents my featured work, social profiles, videos, and interactive features in one responsive experience.
 
-The site is built with a lightweight frontend and Vercel serverless API routes. Its interface includes animated visual elements, theme colors, responsive project cards, and dedicated sections for featured work.
+## ✨ What You'll Find
 
-## ✨ Highlights
-
-| Feature | Description |
+| ✨ Section | 📌 Details |
 |:--|:--|
-| 🧑‍💻 Personal profile | Portfolio introduction, skills and profile details |
-| 🚀 Project showcase | Responsive project cards with links, badges and thumbnails |
-| 🆕 Featured projects | Highlight new work with a **NEW** label |
-| 🤖 AI assistant | Chat interface connected to the server-side AI endpoint |
-| 🎬 Video section | Video previews and playback controls |
-| 🌐 Social channels | Quick links to creator channels and profiles |
-| 🎨 Theme controls | Switch accent colors and visual effects |
-| 📊 Visit counter | Public visit statistics through an API endpoint |
-| ✉️ Contact form | Validated contact messages stored through Firebase |
-| 🛠️ Admin panel | Manage project and video metadata after authentication |
-| 📱 Responsive layout | Adapted for mobile, tablet and desktop screens |
+| 🧑‍💻 About | Personal introduction and profile |
+| 🚀 My Projects | Project cards with links, descriptions and NEW/HOT labels |
+| 🎥 Videos | Video previews and content |
+| 🤖 AI Chat | Interactive AI assistant interface |
+| 🎨 Appearance | Theme and visual customization |
+| 📬 Contact | Contact and social connection options |
+| 🔐 Admin | Admin tools for supported site content |
 
-## 🧰 Technology Stack
+## 🛍️ Featured Project
 
 <div align="center">
 
-| Frontend | Backend & Services | Hosting |
-|:--:|:--:|:--:|
-| HTML5 | Vercel Functions | Vercel |
-| CSS3 | Firebase Admin SDK | GitHub |
-| JavaScript | Firebase Realtime Database | Google Gemini API |
-| Three.js | Firebase Authentication | — |
-| GSAP | REST API | — |
+### 🆕 SHAKIL STORE
+
+**A separate storefront project**
+
+[![Open Shakil Store](https://img.shields.io/badge/OPEN_SHAKIL_STORE-Visit_Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://shakil-store.vercel.app/)
 
 </div>
 
-## 🗂️ Repository Structure
+## 🧰 Built With
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,js,vercel,firebase,github" alt="Technology stack">
+
+</div>
+
+- **HTML5** — semantic page structure
+- **CSS3** — responsive layouts, components and visual effects
+- **JavaScript** — interactive UI and project rendering
+- **Vercel** — hosting and serverless API deployment
+- **Firebase** — supported authentication and database features
+
+## 🗂️ Project Structure
 
 ```text
 Shakil-Official-Portfolio/
-├── index.html                 # Main portfolio page
-├── admin.html                 # Admin dashboard
-├── assets/                    # Images, icons and static assets
-│   └── shakil-store-logo.png  # Shakil Store project logo
-├── css/
-│   ├── main.css               # Main layout, responsive styles and effects
-│   ├── components.css         # Reusable interface components
-│   └── chatbot.css            # Chatbot styles
-├── js/
-│   ├── animations.js          # UI animations
-│   ├── theme.js               # Theme and accent color controls
-│   ├── navigation.js          # Navigation and menu behavior
-│   ├── projects.js            # Project catalogue and card rendering
-│   ├── chatbot.js              # Chat interface behavior
-│   ├── api-client.js           # Frontend API client
-│   ├── main.js                 # Page initialization and video viewer
-│   └── join-modal.js           # Community invitation modal
-├── api/                        # Vercel serverless API routes
-├── server/
-│   ├── services/               # AI and project data services
-│   └── utils/                  # Validation and Firebase helpers
-├── config/
-│   └── firebase-client.js      # Public Firebase web configuration
-├── database.rules.json         # Firebase Realtime Database rules
-├── .env.example                # Environment variable names (no secrets)
-└── README.md
+├── index.html          # Main portfolio page
+├── admin.html          # Admin interface
+├── assets/             # Images and static assets
+├── css/                # Stylesheets and UI components
+├── js/                 # Frontend scripts and project catalogue
+├── api/                # Serverless API routes
+├── server/             # Server-side services and utilities
+├── config/             # Public client configuration
+├── database.rules.json # Firebase database rules
+└── README.md           # Project documentation
 ```
 
-## 🌍 Live Projects
+## 🚀 Run Locally
 
-<div align="center">
-
-| Project | Description | Link |
-|:--|:--|:--:|
-| 🛍️ **Shakil Store** <br> <img src="assets/shakil-store-logo.png" width="72" alt="Shakil Store logo"> | Dedicated online store experience | [Open Store](https://shakil-store.vercel.app/) |
-| 💻 **Shakil Dev Portfolio** | Main portfolio and featured work | [Visit Website](https://shakil-dev-pro.vercel.app/) |
-
-</div>
-
-## ⚙️ Getting Started
-
-### Requirements
-
-- Node.js (use the version supported by the project)
-- npm
-- A Vercel account for local serverless development
-- Firebase project credentials for admin, contact and visit features
-- Gemini API key for the AI endpoint
-
-### Run locally
+### 1. Clone the repository
 
 ```bash
-# Clone the repository
 git clone https://github.com/CYBER-SHAKIL/Shakil-Official-Portfolio.git
-
-# Enter the project directory
 cd Shakil-Official-Portfolio
+```
 
-# Install dependencies
+### 2. Install dependencies
+
+```bash
 npm install
+```
 
-# Run project checks
-npm run check
+### 3. Start local development
 
-# Start the local Vercel development server
+```bash
 npx vercel dev
 ```
 
-Open the local URL printed by the Vercel CLI.
+Open the local address shown in your terminal.
 
-## 🔐 Environment Configuration
+## 🔐 Environment Variables
 
-Set the following values in **Vercel → Project → Settings → Environment Variables**:
+Configure the environment variables required by the API in your Vercel project settings. Keep private credentials out of GitHub.
 
-| Variable | Purpose |
+Common server-side configuration includes:
+
+- `GEMINI_API_KEY`
+- `FIREBASE_PROJECT_ID`
+- `FIREBASE_DATABASE_URL`
+- `FIREBASE_SERVICE_ACCOUNT_JSON`
+
+Check the current API source and `.env.example` for the exact configuration required by your deployment.
+
+## 🌐 Live Links
+
+| Destination | Link |
 |:--|:--|
-| `GEMINI_API_KEY` | Server-side Gemini API access |
-| `FIREBASE_PROJECT_ID` | Firebase project identifier |
-| `FIREBASE_DATABASE_URL` | Firebase Realtime Database URL |
-| `FIREBASE_SERVICE_ACCOUNT_JSON` | Firebase Admin service-account JSON |
+| 🌐 Portfolio | [shakil-dev-pro.vercel.app](https://shakil-dev-pro.vercel.app/) |
+| 🛍️ Shakil Store | [shakil-store.vercel.app](https://shakil-store.vercel.app/) |
+| 💻 GitHub | [CYBER-SHAKIL](https://github.com/CYBER-SHAKIL) |
+| 📘 Facebook | [Facebook Profile](https://www.facebook.com/profile.php?id=61595978663077) |
+| 💬 Messenger | [Join Messenger](https://m.me/j/AbYFmx9vbR0K3WXt/?send_source=gc%3Acopy_invite_link_t) |
 
-Use `.env.example` as a reference. Never commit real API keys, service-account JSON, private keys, passwords, cookies, or local `.env` files.
-
-## 🛠️ Admin Panel
-
-1. Deploy the project to Vercel and configure the required environment variables.
-2. Enable **Email/Password** sign-in in Firebase Authentication.
-3. Create and verify the authorized administrator account in Firebase.
-4. Review and publish the rules in `database.rules.json` to Firebase Realtime Database.
-5. Open `/admin.html` on the deployed site and sign in.
-
-The admin panel manages project and video metadata. Upload media to a trusted media host and use its HTTPS URL as the thumbnail or media link.
-
-## 🔌 API Routes
-
-| Method | Endpoint | Purpose |
-|:--:|:--|:--|
-| POST | `/api/ai` | Server-side AI response |
-| GET | `/api/projects` | Public project catalogue |
-| POST | `/api/contact` | Validate and store contact messages |
-| GET | `/api/visits` | Increment and return public visit count |
-| GET | `/api/content` | Video/content metadata |
-
-## 🚀 Deployment
-
-This repository is connected to **Vercel**. Push changes to the configured production branch to trigger the deployment workflow.
-
-1. Import the GitHub repository into Vercel.
-2. Configure the environment variables listed above.
-3. Select the required production branch.
-4. Deploy and verify the production URL and serverless functions.
-
-> A successful GitHub commit does not by itself confirm a successful Vercel deployment. Check the Vercel deployment status after each release.
-
-## 🔗 Connect
+## 🤝 Connect
 
 <div align="center">
 
-[![Facebook](https://img.shields.io/badge/Facebook-Profile-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61595978663077)
-[![Messenger](https://img.shields.io/badge/Messenger-Community-0866FF?style=for-the-badge&logo=messenger&logoColor=white)](https://m.me/j/AbYFmx9vbR0K3WXt/?send_source=gc%3Acopy_invite_link_t)
-[![GitHub](https://img.shields.io/badge/GitHub-CYBER--SHAKIL-181717?style=for-the-badge&logo=github)](https://github.com/CYBER-SHAKIL)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61595978663077)
+[![Messenger](https://img.shields.io/badge/Messenger-Join_Community-0866FF?style=for-the-badge&logo=messenger&logoColor=white)](https://m.me/j/AbYFmx9vbR0K3WXt/?send_source=gc%3Acopy_invite_link_t)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/CYBER-SHAKIL)
 
 </div>
 
@@ -198,16 +139,14 @@ This repository is connected to **Vercel**. Push changes to the configured produ
 
 <div align="center">
 
-### 💙 Thanks for visiting!
+### 💙 THANK YOU FOR VISITING
 
-*Building, learning and creating — one project at a time.*
+**Keep learning. Keep building. Keep creating.**
 
-![Visitor Badge](https://visitor-badge.laobi.icu/badge?page_id=CYBER-SHAKIL.Shakil-Official-Portfolio&style=for-the-badge)
-
-**© 2026 · SHAKIL OFFICIAL PORTFOLIO**
+<sub>© 2026 · SHAKIL OFFICIAL PORTFOLIO</sub>
 
 </div>
 
 ---
 
-**Last Updated:** 2026-12-01 01:19:41 (Bangladesh Time, UTC+06:00)
+**Last Updated:** 1 December 2026 · 01:37:50 AM (Bangladesh Time, UTC+06:00)
