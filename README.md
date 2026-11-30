@@ -76,4 +76,4 @@ The AI endpoint needs `GEMINI_API_KEY`; contact and visit endpoints need Firebas
 
 ---
 
-**Last Updated:** 2026-11-30 11:54 PM (Asia/Dhaka, UTC+06:00)
+**Last Updated:** 2026-12-01 · Bangladesh Time (UTC+06:00)
