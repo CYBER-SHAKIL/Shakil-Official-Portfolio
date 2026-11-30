@@ -149,4 +149,4 @@ Check the current API source and `.env.example` for the exact configuration requ
 
 ---
 
-**Last Updated:** 1 December 2026 · 01:50:53 AM (Bangladesh Time, UTC+06:00)
+**Last Updated:** 1 December 2026 · 01:52:20 AM (Bangladesh Time, UTC+06:00)
