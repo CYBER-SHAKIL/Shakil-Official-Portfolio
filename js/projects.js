@@ -52,6 +52,16 @@ let PROJECTS = [
     color2: "#9A3412"
   },
     {
+    name: "Shakil Store",
+    description: "Explore the Shakil Store digital storefront and its latest offerings.",
+    url: "https://shakil-store.vercel.app",
+    badge: "NEW",
+    icon: "SS",
+    image: "assets/shakil-store-logo.png",
+    color1: "#06B6D4",
+    color2: "#4338CA"
+  },
+  {
     name: "Hosting",
     description: "coming soon / Host & Deploy Your Messenger Bots — All in One Place!.",
     url: "",
