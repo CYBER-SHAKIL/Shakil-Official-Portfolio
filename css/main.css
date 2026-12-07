@@ -1570,3 +1570,29 @@ html { scroll-behavior: smooth; }
   .settings-label { font-size: 9px; padding: 6px 7px; }
   .bg-btn { width: 27px; height: 27px; }
 }
+
+
+/* Re-enabled centered Bengali typewriter greeting */
+#personal-info-section .typing-text {
+  display: block;
+  width: 0;
+  max-width: 100%;
+  margin: 0 auto 10px;
+  text-align: center;
+  font-weight: 700;
+  border-right: 2px solid var(--glow-color, #00eaff);
+  white-space: nowrap;
+  overflow: hidden;
+  animation: typing 3.4s steps(34, end) forwards,
+             blink-caret .75s step-end infinite;
+}
+#personal-info-section .typing-text::after {
+  content: "";
+}
+@media (prefers-reduced-motion: reduce) {
+  #personal-info-section .typing-text {
+    width: 100%;
+    border-right: 0;
+    animation: none;
+  }
+}
