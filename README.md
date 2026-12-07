@@ -146,7 +146,7 @@ Check the current API source and `.env.example` for the exact configuration requ
 
 **Keep learning. Keep building. Keep creating.**
 
-<sub>© 2026 · SHAKIL OFFICIAL PORTFOLIO</sub>
+<sub>© 2026 · Shakil Official Portfolio</sub>
 
 </div>
 
