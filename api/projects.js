@@ -8,13 +8,23 @@ export default async function handler(req, res) {
     const snapshot = await getDatabase().ref('portfolioContent/projects').once('value');
     const saved = snapshot.val();
     if (saved && typeof saved === 'object') {
-      const projects = Object.entries(saved).map(([id, item]) => ({
+      // Keep admin-managed projects, but always include the canonical catalogue too.
+      // Ignore empty/invalid URLs and prevent duplicate cards by normalizing URLs.
+      const dynamicProjects = Object.entries(saved).map(([id, item]) => ({
         id, name: item.title || 'Project', description: item.description || '',
-        url: item.url || '#', badge: item.badge || 'NEW', icon: item.icon || 'WEB',
+        url: item.url || '', badge: item.badge || 'NEW', icon: item.icon || 'WEB',
         ...(item.image ? { image: item.image } : {}),
         color1: item.color1 || '#4D6BFE', color2: item.color2 || '#1E3A8A'
-      }));
-      return sendJson(res, 200, { projects });
+      })).filter(item => /^https?:\\/\\//i.test(item.url));
+
+      const seenUrls = new Set(dynamicProjects.map(item => item.url.replace(/\\/$/, '').toLowerCase()));
+      const missingDefaults = getPublicProjects().filter(item => {
+        const key = item.url.replace(/\\/$/, '').toLowerCase();
+        if (!item.url || seenUrls.has(key)) return false;
+        seenUrls.add(key);
+        return true;
+      });
+      return sendJson(res, 200, { projects: [...dynamicProjects, ...missingDefaults] });
     }
   } catch (error) {
     // If Firebase is not configured yet, keep the original portfolio catalogue available.
