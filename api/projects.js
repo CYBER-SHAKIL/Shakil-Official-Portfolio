@@ -19,7 +19,7 @@ export default async function handler(req, res) {
 
       const seenUrls = new Set(dynamicProjects.map(item => item.url.replace(/\/$/, '').toLowerCase()));
       const missingDefaults = getPublicProjects().filter(item => {
-        const key = item.url.replace(/\\/$/, '').toLowerCase();
+        const key = item.url.replace(/\/$/, '').toLowerCase();
         if (!item.url || seenUrls.has(key)) return false;
         seenUrls.add(key);
         return true;
