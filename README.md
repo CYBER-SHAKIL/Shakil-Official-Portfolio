@@ -37,17 +37,19 @@ Welcome to **Shakil Official Portfolio** — the home of my digital projects and
 | 📬 Contact | Contact and social connection options |
 | 🔐 Admin | Admin tools for supported site content |
 
-## 🛍️ Featured Project
+## 🚀 Featured Projects
 
-<div align="center">
+### 🤖 Shakil AI Assistant
 
-### 🆕 SHAKIL STORE
+Chat with an AI assistant through a clean, easy-to-use web interface.
 
-**A separate storefront project**
+[![Open Shakil AI Assistant](https://img.shields.io/badge/OPEN_AI_ASSISTANT-Visit_Website-7C3AED?style=for-the-badge&logo=google-gemini&logoColor=white)](https://shakil-ai-assistant.onrender.com/)
+
+### 🛍️ Shakil Store
+
+Explore products and collections in the Shakil online store.
 
 [![Open Shakil Store](https://img.shields.io/badge/OPEN_SHAKIL_STORE-Visit_Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://shakil-store.vercel.app/)
-
-</div>
 
 ## 🧰 Built With
 
@@ -120,6 +122,7 @@ Check the current API source and `.env.example` for the exact configuration requ
 | Destination | Link |
 |:--|:--|
 | 🌐 Portfolio | [shakil-dev-pro.vercel.app](https://shakil-dev-pro.vercel.app/) |
+| 🤖 Shakil AI Assistant | [shakil-ai-assistant.onrender.com](https://shakil-ai-assistant.onrender.com/) |
 | 🛍️ Shakil Store | [shakil-store.vercel.app](https://shakil-store.vercel.app/) |
 | 💻 GitHub | [CYBER-SHAKIL](https://github.com/CYBER-SHAKIL) |
 | 📘 Facebook | [Facebook Profile](https://www.facebook.com/profile.php?id=61595978663077) |
