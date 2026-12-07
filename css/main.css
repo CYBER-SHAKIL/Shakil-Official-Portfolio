@@ -1540,3 +1540,33 @@ html { scroll-behavior: smooth; }
     outline-offset: 4px;
   }
 }
+
+
+/* Professional display-settings label */
+#colorBox {
+  align-items: center;
+  flex-wrap: wrap;
+}
+.settings-label {
+  color: #eaf7ff;
+  font: 700 11px/1.2 'Orbitron', Arial, sans-serif;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  padding: 7px 9px;
+  border: 1px solid rgba(0, 234, 255, .28);
+  border-radius: 999px;
+  background: rgba(7, 18, 37, .82);
+  box-shadow: 0 0 12px rgba(0, 234, 255, .12);
+  white-space: nowrap;
+}
+.nav-menu a {
+  font-size: 15px;
+  font-weight: 650;
+  letter-spacing: .025em;
+  border-radius: 0 12px 12px 0;
+}
+@media (max-width: 420px) {
+  #colorBox { right: 12px; gap: 7px; }
+  .settings-label { font-size: 9px; padding: 6px 7px; }
+  .bg-btn { width: 27px; height: 27px; }
+}
