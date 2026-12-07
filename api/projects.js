@@ -15,9 +15,9 @@ export default async function handler(req, res) {
         url: item.url || '', badge: item.badge || 'NEW', icon: item.icon || 'WEB',
         ...(item.image ? { image: item.image } : {}),
         color1: item.color1 || '#4D6BFE', color2: item.color2 || '#1E3A8A'
-      })).filter(item => /^https?:\\/\\//i.test(item.url));
+      })).filter(item => /^https?:\/\//i.test(item.url));
 
-      const seenUrls = new Set(dynamicProjects.map(item => item.url.replace(/\\/$/, '').toLowerCase()));
+      const seenUrls = new Set(dynamicProjects.map(item => item.url.replace(/\/$/, '').toLowerCase()));
       const missingDefaults = getPublicProjects().filter(item => {
         const key = item.url.replace(/\\/$/, '').toLowerCase();
         if (!item.url || seenUrls.has(key)) return false;
