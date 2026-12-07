@@ -8,8 +8,11 @@ export default async function handler(req, res) {
     const snapshot = await getDatabase().ref('portfolioContent/projects').once('value');
     const saved = snapshot.val();
     if (saved && typeof saved === 'object') {
-      // Keep admin-managed projects, but always include the canonical catalogue too.
-      // Ignore empty/invalid URLs and prevent duplicate cards by normalizing URLs.
+      // Preserve admin-created projects, but let the canonical catalogue own
+      // metadata (especially verified logo paths) for matching project URLs.
+      const normalizeUrl = value => String(value || '').trim().replace(/\/$/, '').toLowerCase();
+      const canonicalProjects = getPublicProjects();
+      const canonicalByUrl = new Map(canonicalProjects.map(item => [normalizeUrl(item.url), item]));
       const dynamicProjects = Object.entries(saved).map(([id, item]) => ({
         id, name: item.title || 'Project', description: item.description || '',
         url: item.url || '', badge: item.badge || 'NEW', icon: item.icon || 'WEB',
@@ -17,14 +20,17 @@ export default async function handler(req, res) {
         color1: item.color1 || '#4D6BFE', color2: item.color2 || '#1E3A8A'
       })).filter(item => /^https?:\/\//i.test(item.url));
 
-      const seenUrls = new Set(dynamicProjects.map(item => item.url.replace(/\/$/, '').toLowerCase()));
-      const missingDefaults = getPublicProjects().filter(item => {
-        const key = item.url.replace(/\/$/, '').toLowerCase();
-        if (!item.url || seenUrls.has(key)) return false;
-        seenUrls.add(key);
-        return true;
-      });
-      return sendJson(res, 200, { projects: [...dynamicProjects, ...missingDefaults] });
+      const mergedByUrl = new Map();
+      for (const item of dynamicProjects) {
+        const key = normalizeUrl(item.url);
+        const canonical = canonicalByUrl.get(key);
+        mergedByUrl.set(key, canonical ? { ...item, ...canonical, id: item.id } : item);
+      }
+      for (const item of canonicalProjects) {
+        const key = normalizeUrl(item.url);
+        if (!mergedByUrl.has(key)) mergedByUrl.set(key, item);
+      }
+      return sendJson(res, 200, { projects: [...mergedByUrl.values()] });
     }
   } catch (error) {
     // If Firebase is not configured yet, keep the original portfolio catalogue available.
