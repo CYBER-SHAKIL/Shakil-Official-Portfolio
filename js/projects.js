@@ -53,7 +53,7 @@ let PROJECTS = [
   },
     {
     name: "Shakil Store",
-    description: "Discover the Shakil Store — browse the latest products and collections.",
+    description: "Explore products and collections in the Shakil online store.",
     url: "https://shakil-store.vercel.app/",
     badge: "NEW",
     icon: "SS",
@@ -62,15 +62,15 @@ let PROJECTS = [
     color2: "#4338CA"
   },
   {
-    name: "Hosting",
-    description: "coming soon / Host & Deploy Your Messenger Bots — All in One Place!.",
-    url: "",
-    badge: "SOON",
-    icon: "HOST",
-    image: "https://files.catbox.moe/ipmf3l.png",
-    color1: "#F97316",
-    color2: "#9A3412"
-    }
+    name: "Shakil AI Assistant",
+    description: "Chat with an AI assistant through a clean, easy-to-use web interface.",
+    url: "https://shakil-ai-assistant.onrender.com/",
+    badge: "NEW",
+    icon: "AI",
+    image: "assets/shakil-ai-assistant-logo.svg",
+    color1: "#7C3AED",
+    color2: "#06B6D4"
+  }
 ];
 
 function renderProjects() {
