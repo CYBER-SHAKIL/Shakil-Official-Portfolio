@@ -7,7 +7,6 @@ export const projects = [
   { name: 'Shakil APK Store', description: 'Publish and browse Android APKs and source files.', url: 'https://shakil-apk-store.vercel.app/', badge: 'NEW', icon: 'APK', image: 'https://files.catbox.moe/fm82hc.png', color1: '#F97316', color2: '#9A3412' },
   { name: 'Shakil Store', description: 'Explore products and collections in the Shakil online store.', url: 'https://shakil-store.vercel.app/', badge: 'NEW', icon: 'SS', image: 'assets/shakil-store-logo.png', color1: '#00D9FF', color2: '#4338CA' },
   { name: 'Shakil AI Assistant', description: 'Chat with an AI assistant through a clean, easy-to-use web interface.', url: 'https://shakil-ai-assistant.onrender.com/', badge: 'NEW', icon: 'AI', image: 'assets/shakil-ai-assistant-logo.svg', color1: '#7C3AED', color2: '#06B6D4' },
-  { name: 'Hosting', description: 'Coming soon — host and deploy messenger bots.', url: '', badge: 'SOON', icon: 'HOST', image: 'https://files.catbox.moe/ipmf3l.png', color1: '#F97316', color2: '#9A3412' }
 ];
 
 export function getPublicProjects() {
