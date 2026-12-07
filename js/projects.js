@@ -10,7 +10,7 @@ let PROJECTS = [
     url: "https://html-code-edits.netlify.app",
     badge: "HOT",
     icon: "</>",
-    image: "https://files.catbox.moe/8bsw70.png",
+    image: "assets/codevault-logo.svg",
     color1: "#4D6BFE",
     color2: "#1E3A8A"
   },
@@ -20,6 +20,7 @@ let PROJECTS = [
     url: "https://shakil-tampmail.netlify.app",
     badge: "HOT",
     icon: "TM",
+    image: "assets/tampmail-logo.svg",
     color1: "#06B6D4",
     color2: "#075985"
   },
@@ -29,6 +30,7 @@ let PROJECTS = [
     url: "https://shakil-api-server.vercel.app",
     badge: "HOT",
     icon: "QR",
+    image: "assets/qr-generator-logo.svg",
     color1: "#10A37F",
     color2: "#0B6E58"
   },
@@ -38,6 +40,7 @@ let PROJECTS = [
     url: "https://randomcountrys-name-generator.netlify.app",
     badge: "HOT",
     icon: "PG",
+    image: "assets/password-generator-logo.svg",
     color1: "#8B5CF6",
     color2: "#5B21B6"
   },
@@ -47,7 +50,7 @@ let PROJECTS = [
     url: "https://shakil-apk-store.vercel.app/",
     badge: "NEW",
     icon: "APK",
-    image: "https://files.catbox.moe/fm82hc.png",
+    image: "assets/apk-store-logo.svg",
     color1: "#F97316",
     color2: "#9A3412"
   },
@@ -64,7 +67,7 @@ let PROJECTS = [
   {
     name: "Shakil AI Assistant",
     description: "Chat with an AI assistant through a clean, easy-to-use web interface.",
-    url: "https://shakil-ai-assistant.onrender.com/",
+    url: "https://shakil-ai-assistant.onrender.com",
     badge: "NEW",
     icon: "AI",
     image: "assets/shakil-ai-assistant-logo.svg",
@@ -89,7 +92,9 @@ function renderProjects() {
   PROJECTS.forEach(project => {
     const card = document.createElement('a');
     card.className = 'project-card';
-    card.href = project.url;
+    const destination = new URL(String(project.url || '').trim(), window.location.href);
+    if (!['https:', 'http:'].includes(destination.protocol)) return;
+    card.href = destination.href;
     card.target = '_blank';
     card.rel = 'noopener noreferrer';
     card.setAttribute('aria-label', `${project.name}: ${project.description}`);
