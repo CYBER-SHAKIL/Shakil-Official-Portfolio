@@ -125,14 +125,14 @@ Check the current API source and `.env.example` for the exact configuration requ
 | 🤖 Shakil AI Assistant | [shakil-ai-assistant.onrender.com](https://shakil-ai-assistant.onrender.com/) |
 | 🛍️ Shakil Store | [shakil-store.vercel.app](https://shakil-store.vercel.app/) |
 | 💻 GitHub | [CYBER-SHAKIL](https://github.com/CYBER-SHAKIL) |
-| 📘 Facebook | [Facebook Profile](https://www.facebook.com/profile.php?id=61595978663077) |
+| 📘 Facebook | [Facebook Profile](https://www.facebook.com/Shakil.XFS) |
 | 💬 Messenger | [Join Messenger](https://m.me/j/AbYFmx9vbR0K3WXt/?send_source=gc%3Acopy_invite_link_t) |
 
 ## 🤝 Connect
 
 <div align="center">
 
-[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61595978663077)
+[![Facebook](https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/Shakil.XFS)
 [![Messenger](https://img.shields.io/badge/Messenger-Join_Community-0866FF?style=for-the-badge&logo=messenger&logoColor=white)](https://m.me/j/AbYFmx9vbR0K3WXt/?send_source=gc%3Acopy_invite_link_t)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/CYBER-SHAKIL)
 
@@ -152,4 +152,4 @@ Check the current API source and `.env.example` for the exact configuration requ
 
 ---
 
-**Last Updated:** 7 December 2026 · 03:30:04 PM (Bangladesh Time, UTC+06:00)
+**Last Updated:** 8 December 2026 · 08:27 PM (Bangladesh Time, UTC+06:00)
