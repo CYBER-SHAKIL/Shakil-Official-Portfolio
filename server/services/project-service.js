@@ -5,7 +5,7 @@ export const projects = [
   { name: 'QR Code Generator', description: 'Make custom QR codes for links, Wi-Fi, contacts and more.', url: 'https://shakil-api-server.vercel.app', badge: 'HOT', icon: 'QR', image: 'assets/qr-generator-logo.svg', color1: '#10A37F', color2: '#0B6E58' },
   { name: 'Password Generator', description: 'Generate strong passwords quickly and easily.', url: 'https://randomcountrys-name-generator.netlify.app', badge: 'HOT', icon: 'PG', image: 'assets/password-generator-logo.svg', color1: '#8B5CF6', color2: '#5B21B6' },
   { name: 'Shakil APK Store', description: 'Publish and browse Android APKs and source files.', url: 'https://shakil-apk-store.vercel.app/', badge: 'NEW', icon: 'APK', image: 'assets/apk-store-logo.svg', color1: '#F97316', color2: '#9A3412' },
-  { name: 'Shakil Store', description: 'Explore products and collections in the Shakil online store.', url: 'https://shakil-store.vercel.app/', badge: 'NEW', icon: 'SS', image: 'assets/shakil-store-logo.png', color1: '#00D9FF', color2: '#4338CA' },
+  { name: 'Shakil E-Commerce', description: 'Discover quality products and enjoy a smooth, convenient online shopping experience with Shakil E-Commerce.', url: 'https://shakil-ecommerce-bd.vercel.app/', badge: 'NEW', icon: 'SS', image: 'assets/shakil-store-logo.png', color1: '#00D9FF', color2: '#4338CA' },
   { name: 'Shakil AI Assistant', description: 'Chat with an AI assistant through a clean, easy-to-use web interface.', url: 'https://shakil-ai-assistant.onrender.com', badge: 'NEW', icon: 'AI', image: 'assets/shakil-ai-assistant-logo.svg', color1: '#7C3AED', color2: '#06B6D4' },
 ];
 
