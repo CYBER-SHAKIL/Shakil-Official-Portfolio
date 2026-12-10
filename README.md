@@ -45,11 +45,11 @@ Chat with an AI assistant through a clean, easy-to-use web interface.
 
 [![Open Shakil AI Assistant](https://img.shields.io/badge/OPEN_AI_ASSISTANT-Visit_Website-7C3AED?style=for-the-badge&logo=google-gemini&logoColor=white)](https://shakil-ai-assistant.onrender.com/)
 
-### 🛍️ Shakil Store
+### 🛍️ Shakil E-Commerce
 
 Explore products and collections in the Shakil online store.
 
-[![Open Shakil Store](https://img.shields.io/badge/OPEN_SHAKIL_STORE-Visit_Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://shakil-store.vercel.app/)
+[![Open Shakil E-Commerce](https://img.shields.io/badge/OPEN_SHAKIL_ECOMMERCE-Visit_Website-06B6D4?style=for-the-badge&logo=vercel&logoColor=white)](https://shakil-ecommerce-bd.vercel.app/)
 
 ## 🧰 Built With
 
@@ -123,7 +123,7 @@ Check the current API source and `.env.example` for the exact configuration requ
 |:--|:--|
 | 🌐 Portfolio | [shakil-dev-pro.vercel.app](https://shakil-dev-pro.vercel.app/) |
 | 🤖 Shakil AI Assistant | [shakil-ai-assistant.onrender.com](https://shakil-ai-assistant.onrender.com/) |
-| 🛍️ Shakil Store | [shakil-store.vercel.app](https://shakil-store.vercel.app/) |
+| 🛍️ Shakil E-Commerce | [shakil-ecommerce-bd.vercel.app](https://shakil-ecommerce-bd.vercel.app/) |
 | 💻 GitHub | [CYBER-SHAKIL](https://github.com/CYBER-SHAKIL) |
 | 📘 Facebook | [Facebook Profile](https://www.facebook.com/Shakil.XFS) |
 | 💬 Messenger | [Join Messenger](https://m.me/j/AbYFmx9vbR0K3WXt/?send_source=gc%3Acopy_invite_link_t) |
@@ -152,4 +152,4 @@ Check the current API source and `.env.example` for the exact configuration requ
 
 ---
 
-**Last Updated:** 8 December 2026 · 08:27 PM (Bangladesh Time, UTC+06:00)
+**Last Updated:** 10 December 2026 · 06:53 AM (Bangladesh Time, UTC+06:00)
