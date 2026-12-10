@@ -55,9 +55,9 @@ let PROJECTS = [
     color2: "#9A3412"
   },
     {
-    name: "Shakil Store",
-    description: "Explore products and collections in the Shakil online store.",
-    url: "https://shakil-store.vercel.app/",
+    name: "Shakil E-Commerce",
+    description: "Discover quality products and enjoy a smooth, convenient online shopping experience with Shakil E-Commerce.",
+    url: "https://shakil-ecommerce-bd.vercel.app/",
     badge: "NEW",
     icon: "SS",
     image: "assets/shakil-store-logo.png",
