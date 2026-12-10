@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&weight=900&size=48&duration=2200&pause=500&color=00D9FF&center=true&vCenter=true&width=720&height=90&lines=SHAKIL;OFFICIAL+PORTFOLIO;CREATIVE+PROJECTS" alt="SHAKIL animated title">
 
-### OFFICIAL PORTFOLIO & DIGITAL PROJECTS
+### OFFICIAL PORTFOLIO & WEB DEVELOPER
 
 <p>
   <a href="https://shakil-dev-pro.vercel.app/"><img src="https://img.shields.io/badge/🌐_LIVE_WEBSITE-Visit_Now-00C7E8?style=for-the-badge" alt="Live Website"></a>
@@ -15,7 +15,7 @@
 <img src="https://img.shields.io/badge/DEPLOYMENT-Vercel-000000?style=flat-square&logo=vercel">
 <img src="https://img.shields.io/badge/MADE_IN-Bangladesh-006A4E?style=flat-square">
 
-**A personal space for projects, experiments and creative work.**
+**Explore Shakil’s web development portfolio, featured projects, and creative digital experiences.**
 
 </div>
 
@@ -152,4 +152,4 @@ Check the current API source and `.env.example` for the exact configuration requ
 
 ---
 
-**Last Updated:** 10 December 2026 · 06:53 AM (Bangladesh Time, UTC+06:00)
+**Last Updated:** 10 December 2026 · 07:19 AM (Bangladesh Time, UTC+06:00)
